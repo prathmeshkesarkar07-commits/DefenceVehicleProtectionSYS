@@ -1,0 +1,19 @@
+SMART DEFENCE VEHICLE PROTECTION SYSTEM - SAFETY REPORT
+=======================================================
+
+ID: 1001 | Name: Army Vehicle | Model: AR-01
+Risk: 47/100 | Battery: 35.0% | Temperature: 85.0 C | Vibration: 7.0 | Smoke: NO
+Mission status: WARNING
+
+ID: 1002 | Name: Army Truck | Model: AT-01
+Risk: 33/100 | Battery: 80.0% | Temperature: 30.0 C | Vibration: 5.0 | Smoke: YES
+Mission status: NOT READY
+
+ID: 1003 | Name: Army Gypsy | Model: AG-01
+Risk: 20/100 | Battery: 25.0% | Temperature: 35.0 C | Vibration: 5.0 | Smoke: NO
+Mission status: WARNING
+
+Fleet total: 3 | Ready: 0 | Warning: 2 | Not ready: 1
+This report is generated from user-entered/simulated readings.
+Risk/readiness thresholds are prototype rules, not military standards.
+
