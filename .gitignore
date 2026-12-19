@@ -1,0 +1,21 @@
+# Compiled build files
+build/*.exe
+build/*.o
+build/*.obj
+build/*.a
+build/*.lib
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# IDE temporary files
+.vscode/
+*.user
+*.suo
+
+# GoogleTest generated files
+external/gtest-build/
+external/gtest-install/
+external/googletest.zip

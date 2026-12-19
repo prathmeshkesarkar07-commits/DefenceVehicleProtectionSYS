@@ -17,3 +17,14 @@ Fleet total: 3 | Ready: 0 | Warning: 2 | Not ready: 1
 This report is generated from user-entered/simulated readings.
 Risk/readiness thresholds are prototype rules, not military standards.
 
+SMART DEFENCE VEHICLE PROTECTION SYSTEM - SAFETY REPORT
+=======================================================
+
+ID: 1001 | Name: Army Truck | Model: AT-01
+Risk: 18/100 | Battery: 80.0% | Temperature: 72.0 C | Vibration: 4.0 | Smoke: NO
+Mission status: READY
+
+Fleet total: 1 | Ready: 1 | Warning: 0 | Not ready: 0
+This report is generated from user-entered/simulated readings.
+Risk/readiness thresholds are prototype rules, not military standards.
+

@@ -1,4 +1,2 @@
 id,name,model,year,battery,temperature,vibration,smoke,operatingHours,riskScore
-1001,Army Vehicle,AR-01,2024,35.00,85.00,7.00,0,500.00,47
-1002,Army Truck,AT-01,2025,80.00,30.00,5.00,1,500.00,33
-1003,Army Gypsy,AG-01,2026,25.00,35.00,5.00,0,350.00,20
+1001,Army Truck,AT-01,2025,80.00,72.00,4.00,0,130.00,18

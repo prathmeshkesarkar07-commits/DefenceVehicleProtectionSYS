@@ -1,1 +1,4 @@
 DateTime,VehicleID,Name,Battery,Temperature,Vibration,Smoke,OperatingHours,RiskScore
+2026-12-19 13:20:09,1001,Army Truck,85.00,65.00,2.00,0,120.00,0
+2026-12-19 13:23:56,1001,Army Truck,82.00,68.00,3.00,0,125.00,0
+2026-12-19 13:24:21,1001,Army Truck,80.00,72.00,4.00,0,130.00,18
